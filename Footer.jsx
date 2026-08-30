@@ -313,7 +313,7 @@ export default function Footer() {
             ))}
           </div>
           <p style={{ fontSize: 12, color: 'rgba(245,240,232,0.25)', margin: 0 }}>
-            Designed with ♥ in Islamabad
+            Designed with ❤ in Islamabad
           </p>
         </div>
       </div>
