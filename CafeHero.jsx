@@ -29,7 +29,7 @@ const WAYPOINTS = [
   { pos: new THREE.Vector3(-1.5,  2.0,  3), lookAt: new THREE.Vector3(-3.0, 0.9, -2.0) },
 ]
 
-const TOTAL_DURATION = 9.0   // seconds
+const TOTAL_DURATION = 9.5   // seconds
 const SETTLE_AT      = 0.86  // fraction where motion stops and breathing begins
 
 // ── Café GLB ──────────────────────────────────────────────────────────────────
