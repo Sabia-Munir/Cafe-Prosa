@@ -102,7 +102,7 @@ const sections = [
 
 const itemVariants = {
   hidden: { y: 32, opacity: 0 },
-  show:   { y: 0,  opacity: 1, transition: { type: 'spring', stiffness: 70, damping: 16 } },
+  show:   { y: 0,  opacity: 1, transition: { type: 'spring', stiffness: 70, damping: 18 } },
   exit:   { y: -24, opacity: 0, transition: { duration: 0.3, ease: [0.4, 0, 1, 1] } },
 }
 
