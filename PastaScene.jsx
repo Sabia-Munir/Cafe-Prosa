@@ -133,7 +133,7 @@ const BOWLS = [
   { glbPath: '/pasta2.glb', scale: 0.6, position: [2.0, 0.2, 0], steamOffset: [0, 0.85, 0] },
 ]
 
-const SHOW_DURATION = 5000
+const SHOW_DURATION = 5500
 
 export default function PastaScene({ scrollProgress = 0 }) {
   const [currentIndex, setCurrentIndex] = useState(0)
