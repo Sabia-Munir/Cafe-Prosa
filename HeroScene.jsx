@@ -95,7 +95,7 @@ export default function HeroScene() {
       {/* Warm ambient lighting */}
       <ambientLight intensity={0.6} color="#FFF3E0" />
       <directionalLight position={[5, 10, 5]}  intensity={1.2} color="#FFF8F0" castShadow />
-      <pointLight      position={[-3, 4, 2]}   intensity={0.8} color="#FFB347" distance={12} />
+      <pointLight      position={[-3, 4, 2]}   intensity={0.9} color="#FFB347" distance={12} />
       <pointLight      position={[3,  2, -2]}  intensity={0.5} color="#FFD080" distance={10} />
       <pointLight      position={[0,  6, 0]}   intensity={0.4} color="#FFFFFF"  distance={15} />
 
