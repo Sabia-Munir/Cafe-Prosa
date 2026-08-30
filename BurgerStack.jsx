@@ -6,12 +6,12 @@ import * as THREE from 'three'
 
 // Explode directions per layer index — radially outward + vertical spread
 const EXPLODE_DIRS = [
-  new THREE.Vector3( 0,    2.8,  0   ),  // top bun — flies straight up
+  new THREE.Vector3( 0,    3.0,  0   ),  // top bun — flies straight up
   new THREE.Vector3( 1.6,  1.4,  0.4 ),  // lettuce — up-right
   new THREE.Vector3(-1.6,  0.9, -0.4 ),  // tomato  — up-left
   new THREE.Vector3( 0.8,  0.3,  1.6 ),  // cheese  — forward
   new THREE.Vector3(-0.8, -0.6, -1.6 ),  // patty   — back-left
-  new THREE.Vector3( 0,   -1.6,  0   ),  // bot bun — straight down
+  new THREE.Vector3( 0,   -1.8,  0   ),  // bot bun — straight down
 ]
 
 export default function BurgerStack({ scrollProgress = 0 }) {
