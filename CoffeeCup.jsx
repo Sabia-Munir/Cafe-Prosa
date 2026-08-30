@@ -166,7 +166,7 @@ const COFFEES = [
   },
 ]
 
-const SHOW_DURATION = 5000
+const SHOW_DURATION = 5500
 
 // ── Main export ───────────────────────────────────────────────────────────────
 export default function CoffeeCup({ scrollProgress = 0 }) {
