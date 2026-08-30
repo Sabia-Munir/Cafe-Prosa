@@ -43,10 +43,10 @@ export default function Footer() {
       }}
     >
       {/* Top decorative border */}
-      <div style={{
-        height: 3,
-        background: 'linear-gradient(90deg, #C4A06A, #8B5E3C, #C4A06A)',
-      }} />
+        <div style={{
+          height: 3,
+          background: 'linear-gradient(90deg, #C4A06A 0%, #8B5E3C 50%, #C4A06A 100%)',
+        }} />
 
       {/* Main footer content */}
       <div style={{
