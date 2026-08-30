@@ -158,7 +158,7 @@ const PIZZAS = [
 ]
 
 // How long each pizza stays visible (ms)
-const SHOW_DURATION = 5000
+const SHOW_DURATION = 5500
 
 export default function PizzaScene({ scrollProgress = 0 }) {
   const [currentIndex, setCurrentIndex] = useState(0)
