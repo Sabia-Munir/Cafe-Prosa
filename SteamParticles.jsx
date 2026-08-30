@@ -2,7 +2,7 @@ import { useRef, useMemo } from 'react'
 import { useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
 
-export default function SteamParticles({ position = [0, 0, 0], count = 60, color = '#C8D8C0' }) {
+export default function SteamParticles({ position = [0, 0, 0], count = 65, color = '#C8D8C0' }) {
   const pointsRef = useRef()
 
   const { positions, velocities, lifetimes, phases } = useMemo(() => {
