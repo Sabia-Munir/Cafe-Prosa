@@ -135,7 +135,7 @@ export default function HeroPage({ onEnter }) {
           initial="hidden"
           animate={loaded ? "show" : "hidden"}
           style={{
-            width: 80,
+            width: 90,
             height: 1,
             background: 'linear-gradient(90deg, transparent, #C8A850, transparent)',
             margin: '16px auto',
