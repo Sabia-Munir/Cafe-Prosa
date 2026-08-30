@@ -14,9 +14,9 @@ const sections = [
     heading:   'A Table\nAwaits You',
     sub:       'Our Story',
     desc:      'Every corner of Cafeprosa holds a memory. Pull up a chair, let the aroma guide you.',
-    bg:        '#1A2B1F',          // deep mint-tinted dark green
-    text:      '#E8F5EC',          // soft mint white
-    sub_color: '#7EC8A0',          // bright mint accent
+    bg:        '#1A2B1F',
+    text:      '#E8F5EC',
+    sub_color: '#7EC8A0',
     desc_color:'rgba(232,245,236,0.65)',
     accent:    '#7EC8A0',
     btn_outline_color: 'rgba(126,200,160,0.5)',
