@@ -120,7 +120,7 @@ export default function HeroPage({ onEnter }) {
             fontWeight: 700,
             fontSize: 'clamp(52px, 8vw, 110px)',
             lineHeight: 1.0,
-            letterSpacing: '-2px',
+            letterSpacing: '-3px',
             color: '#F5EDD8',
             margin: '0 0 12px',
             textShadow: '0 4px 40px rgba(0,0,0,0.6)',
