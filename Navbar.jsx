@@ -107,7 +107,7 @@ export default function Navbar({ isDark = false, accent = '#C8882A', scrollToSec
               fontFamily: 'system-ui, sans-serif',
               fontSize: 12, fontWeight: 600,
               cursor: 'pointer',
-              letterSpacing: '0.04em',
+              letterSpacing: '0.06em',
               boxShadow: `0 2px 12px ${accent}55`,
               transition: 'transform 0.2s, box-shadow 0.2s',
             }}
