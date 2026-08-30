@@ -175,7 +175,7 @@ export default function Scene3D({ scrollProgress = 0 }) {
         />
       </Environment>
 
-      {/* Warm cafe lighting — amber key + soft sage fill */}
+      {/* Warm cafe lighting — amber key + soft warm fill */}
       <ambientLight intensity={0.7} color="#F5EAD8" />
       <directionalLight
         position={[3, 8, 4]}
