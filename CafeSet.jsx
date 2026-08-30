@@ -87,7 +87,7 @@ export default function CafeSet() {
   useFrame((state) => {
     if (!groupRef.current) return
     const t = state.clock.elapsedTime
-    groupRef.current.rotation.y = t * 0.18
+    groupRef.current.rotation.y = t * 0.15
     groupRef.current.position.y = Math.sin(t * 0.55) * 0.06
   })
 
